@@ -1,0 +1,9 @@
+{
+    "name": "Tobacco Farming Intelligence Platform",
+    "short_name": "TFIP",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#0B4D3A",
+    "icons": []
+}
